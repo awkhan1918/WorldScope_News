@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorldScope News | Global Authority in Journalism</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Playfair for Headings, Inter for Body -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+</head>
+<body class="dark-theme">
+
+    <!-- Breaking News Ticker -->
+    <div class="breaking-ticker">
+        <span class="ticker-label">BREAKING</span>
+        <marquee behavior="scroll" direction="left">
+            Global Markets Surge as Tech Giants Announce AI Breakthrough... New Peace Treaty Signed in Middle East... WorldScope Exclusive: Deep Sea Exploration Reveals Lost City...
+        </marquee>
+    </div>
+
+    <!-- Header Section -->
+    <header class="main-header sticky">
+        <div class="top-bar">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="logo">
+                <h1>WorldScope <span>News</span></h1>
+            </div>
+            <div class="header-actions">
+                <button id="lang-switch">اردو</button>
+                <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+                <div class="search-box">
+                    <input type="text" placeholder="Search Global News...">
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">World</a></li>
+                <li><a href="#">Pakistan</a></li>
+                <li><a href="#">Business</a></li>
+                <li><a href="#">Tech</a></li>
+                <li><a href="#">Science</a></li>
+                <li><a href="#">Opinion</a></li>
+                <li><a href="#">Videos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-grid">
+            <div class="main-featured card-glass">
+                <img src="https://images.unsplash.com/photo-1585829365234-781fcdcc4810?auto=format&fit=crop&w=1200" alt="News">
+                <div class="overlay">
+                    <span class="category-tag">Geopolitics</span>
+                    <h2>The New Silk Road: How Global Trade is Shifting in 2024</h2>
+                    <p>By Jonathan Vance • 5 min read</p>
+                </div>
+            </div>
+            
+            <div class="side-featured">
+                <div class="mini-card card-glass">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=400" alt="Tech">
+                    <div class="overlay-small">
+                        <h3>Cyber Security: The Invisible War</h3>
+                    </div>
+                </div>
+                <div class="mini-card card-glass">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=400" alt="Science">
+                    <div class="overlay-small">
+                        <h3>Mars Mission: First Habitat Ready</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-bar">
+            <h3>Subscribe to WorldScope Daily</h3>
+            <form>
+                <input type="email" placeholder="Your Professional Email">
+                <button class="btn-gold">Join the Elite</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <h2>WorldScope</h2>
+                <p>Delivering precision, truth, and global perspective from our newsrooms in London, Dubai, and Islamabad.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Fact Check</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2024 WorldScope News Network. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
